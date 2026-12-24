@@ -10,6 +10,10 @@
 - **[Download-Manager](https://github.com/Rachakonda-Ravi/Download-Manager)** — A Java-based application for managing and organizing file downloads efficiently.
 - **[Library_Management](https://github.com/Rachakonda-Ravi/Library_Management)** — A shell-scripted library management system to handle cataloging and records.
 - **[PDF-UTILS](https://github.com/Rachakonda-Ravi/IMG-PDF)** — A lightweight JavaScript tool to convert images into PDF documents.
+- **[offline-resume-builder](https://github.com/Rachakonda-Ravi/offline-resume-builder)** – Offline-first web resume builder with local PDF/image certificate OCR, 3 A4 templates, drag-to-reorder sections, JSON save/load, and selectable-text PDF export. 
+- **[billbook-android](https://github.com/Rachakonda-Ravi/billbook-android)** – Offline Android shop billing ledger with item catalog, discounts/tax, exact-amount UPI QR codes (ZXing), receipt image sharing, and recipient PDF export. 
+- **[real-monster-android](https://github.com/Rachakonda-Ravi/real-monster-android)** – Offline Android floating overlay counter for short-form reels and likes with swipe detection, growing monster feedback, and rolling daily/weekly/monthly stats. 
+- **[narrative-atlas](https://github.com/Rachakonda-Ravi/narrative-atlas)** – Writing and publishing workspace for AO3 chapters, with chapter checks, Drive import, and FanFiction.Net preparation.
 
 ## 🛠️ Technologies & Tools
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
